@@ -1,6 +1,6 @@
 # NFC-26-chistmas
 
-<img width="674" height="497" alt="image" src="https://github.com/user-attachments/assets/be250138-c4d5-4171-9813-9c726fe2f44b" />
+<img width="600" height="456" alt="image" src="https://github.com/user-attachments/assets/c12e199c-f9d4-49ca-bd70-b0799115f57f" />
 
 
 ## what is it
